@@ -1,0 +1,78 @@
+.icon {
+  width: 100px;
+}
+
+body {
+  background-color: #eeeeee;
+  display:flex;
+}
+
+aside {
+  width: auto;
+  align-items: center;
+  background: white;
+  padding: 30px;
+  margin: 30px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.5);
+  text-align: center;
+}
+
+#banner {
+width: 100%;
+}
+
+h1, h2, h3{
+  color: #D4261C;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+div {
+background: white;
+padding: 30px;
+margin: 30px;
+border-radius: 30px;
+box-shadow: 0 10px 30px rgba(0,0,0,.5);
+}
+
+ol {
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+a {
+  display: block;
+  transform: translateY(0px);
+  transition: all 0.5s;
+}
+
+  a:hover {
+  transform: translateY(-10px);
+}
+
+.profil_user {
+  border-radius: 50px;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
